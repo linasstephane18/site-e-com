@@ -237,3 +237,19 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
   .engagements { grid-template-columns: 1fr; }
   .pied__colonnes { grid-template-columns: 1fr; gap: 24px; }
 }
+
+/* zoomieskids */
+.logo { font-size: 26px; }
+.categories--deux { grid-template-columns: 1fr 1fr; grid-template-rows: none; height: 520px; }
+.grille--trois { grid-template-columns: repeat(3, 1fr); }
+.carte__image img[src*="produits/"] { object-fit: contain; background: var(--fond); }
+.une__image img[src*="produits/"] { background: var(--fond); }
+.faits { list-style: none; padding: 0; margin: 4px 0 6px; display: flex; flex-wrap: wrap; gap: 8px; }
+.faits li { background: var(--surface); border-radius: 999px; padding: 9px 16px; font-size: 14px; }
+.pied__marque { font-size: clamp(80px, 19vw, 300px); }
+@media (max-width: 1024px) { .grille--trois { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 760px) {
+  .categories--deux { grid-template-columns: 1fr; height: auto; }
+  .categories--deux .categorie { aspect-ratio: 4 / 3; }
+  .categories--deux .categorie__nom em { display: inline; }
+}

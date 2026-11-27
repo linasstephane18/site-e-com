@@ -1,4 +1,4 @@
-# Plan — Lumen (nom provisoire)
+# Plan — zoomieskids
 
 Brief incomplet : seule la référence a été fournie. Nom, contact et catalogue sont provisoires,
 déduits de la référence (mode femme / homme), à remplacer par ceux du client.
