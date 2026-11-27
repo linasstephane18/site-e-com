@@ -45,227 +45,82 @@
 
 <main>
 
-  <!-- Héros : deux univers -->
-  <section class="heros encart">
-    <div class="heros__intro">
-      <span class="sur-titre">Jouets &amp; accessoires</span>
-      <h1>Pour bébé qui découvre, pour l'enfant qui construit.</h1>
-      <p>Des jouets de construction pour poser les écrans, et des accessoires pour le quotidien de bébé.</p>
-    </div>
-    <div class="univers">
-      <a class="univers__carte univers__carte--bebe" href="#">
-        <div class="univers__texte">
-          <span class="badge badge--clair">De 0 à 3 ans</span>
-          <h2>Bébé</h2>
-          <p>Bain, repas et apprentissage de la propreté.</p>
-          <span class="bouton bouton--sombre">Voir l'univers bébé <i aria-hidden="true">→</i></span>
-        </div>
-        <figure class="cadre cadre--rond">
-          <img src="https://images.unsplash.com/photo-1522771930-78848d9293e8?w=800&h=900&fit=crop&crop=faces&q=80" alt="Bébé en combinaison ourson">
-        </figure>
-      </a>
-      <a class="univers__carte univers__carte--enfants" href="#">
-        <div class="univers__texte">
-          <span class="badge badge--voile">Dès 3 ans</span>
-          <h2>Enfants</h2>
-          <p>Construction magnétique, cubes aimantés et jeux de logique.</p>
-          <span class="bouton bouton--blanc">Voir l'univers enfants <i aria-hidden="true">→</i></span>
-        </div>
-        <figure class="cadre cadre--clair">
-          <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=800&h=900&fit=crop&q=80" alt="Petit train en bois et maisons de jouets">
-        </figure>
-      </a>
-    </div>
+  <!-- Catégories -->
+  <section class="encart categories-rondes">
+    <a href="#"><span class="pastille"><img src="https://images.unsplash.com/photo-1522771930-78848d9293e8?w=400&h=400&fit=crop&crop=faces&q=80" alt=""></span>Bébé</a>
+    <a href="#"><span class="pastille"><img src="img/produits/blocs-magnetiques.jpg" alt=""></span>Enfants</a>
   </section>
 
-  <!-- Raccourcis catégories -->
-  <section class="section encart raccourcis">
-    <div class="raccourcis__groupe">
-      <h3>Bébé</h3>
-      <div class="ronds">
-        <a href="#"><span class="pastille"><img src="img/produits/siege-bain.jpg" alt=""></span>Bain</a>
-        <a href="#"><span class="pastille"><img src="img/produits/biberon.jpg" alt=""></span>Repas</a>
-        <a href="#"><span class="pastille"><img src="img/produits/culottes.jpg" alt=""></span>Propreté</a>
-      </div>
+  <!-- Bannière -->
+  <section class="encart banniere">
+    <div class="banniere__texte">
+      <span class="badge badge--voile">zoomieskids</span>
+      <h1>Des jouets de construction anti écran et des accessoires pour bébé.</h1>
+      <a class="bouton bouton--blanc" href="#">Voir la boutique <i aria-hidden="true">→</i></a>
     </div>
-    <div class="raccourcis__groupe">
-      <h3>Enfants</h3>
-      <div class="ronds">
-        <a href="#"><span class="pastille"><img src="img/produits/blocs-magnetiques.jpg" alt=""></span>Construction magnétique</a>
-        <a href="#"><span class="pastille"><img src="img/placeholder-1x1.png" alt=""></span>Cubes aimantés</a>
-        <a href="#"><span class="pastille"><img src="img/placeholder-1x1.png" alt=""></span>Jeux de logique</a>
-      </div>
-    </div>
+    <figure class="cadre cadre--clair banniere__photo">
+      <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=900&h=900&fit=crop&q=80" alt="Bébé entouré de jouets sur un tapis blanc">
+    </figure>
   </section>
 
-  <!-- Univers enfants -->
-  <section class="section encart bande bande--enfants">
-    <div class="bande__tete">
-      <div>
-        <span class="sur-titre">Univers enfants</span>
-        <h2>Construire avec ses mains</h2>
-      </div>
+  <!-- Filtres -->
+  <nav class="encart filtres" aria-label="Catégories">
+    <a href="#" class="actif">Tout</a>
+    <a href="#">Bébé</a>
+    <a href="#">Enfants</a>
+  </nav>
+
+  <!-- Enfants -->
+  <section class="encart rayon">
+    <div class="rayon__tete">
+      <h2>Enfants</h2>
       <a class="voir-tout" href="#">Voir tout</a>
     </div>
     <div class="grille">
       <article class="carte">
-        <a class="carte__image" href="#"><img src="img/produits/blocs-magnetiques.jpg" alt="Cubes magnétiques de construction"><span class="badge badge--jaune">Nouveau</span></a>
-        <div class="carte__corps">
-          <h3><a href="#">Cubes magnétiques de construction — 150 pièces</a></h3>
-          <div class="carte__pied">
-            <p class="prix">59,00&nbsp;€</p>
-            <a class="ajout" href="#" aria-label="Ajouter au panier">+</a>
-          </div>
-        </div>
+        <a class="carte__image" href="#"><img src="img/produits/blocs-magnetiques.jpg" alt="Cubes magnétiques de construction"></a>
+        <h3><a href="#">Cubes magnétiques de construction — 150 pièces</a></h3>
+        <p class="prix">59,00&nbsp;€</p>
       </article>
-      <article class="carte">
-        <a class="carte__image" href="#"><img src="img/placeholder-1x1.png" alt=""></a>
-        <div class="carte__corps">
-          <h3><a href="#">Cubes aimantés</a></h3>
-          <div class="carte__pied">
-            <p class="prix">39,00&nbsp;€</p>
-            <a class="ajout" href="#" aria-label="Ajouter au panier">+</a>
-          </div>
-        </div>
-      </article>
-      <article class="carte">
-        <a class="carte__image" href="#"><img src="img/placeholder-1x1.png" alt=""><span class="badge badge--promo">−13&nbsp;%</span></a>
-        <div class="carte__corps">
-          <h3><a href="#">Jeu de logique</a></h3>
-          <div class="carte__pied">
-            <p class="prix"><del>39,00&nbsp;€</del> 34,00&nbsp;€</p>
-            <a class="ajout" href="#" aria-label="Ajouter au panier">+</a>
-          </div>
-        </div>
+      <article class="carte carte--attente">
+        <div class="carte__image"><span>Photo à venir</span></div>
+        <h3>Jouet de construction</h3>
+        <p class="prix">39,00&nbsp;€</p>
       </article>
     </div>
   </section>
 
-  <!-- Produit à la une -->
-  <section class="section encart une">
-    <figure class="une__image cadre">
-      <img src="img/produits/blocs-magnetiques.jpg" alt="Cubes magnétiques assemblés en maison et cascade">
-    </figure>
-    <div class="une__fiche">
-      <span class="sur-titre">Le préféré · Enfants</span>
-      <h2>Cubes magnétiques de construction</h2>
-      <p class="une__texte">Des cubes qui s'assemblent par aimants pour bâtir une maison, des arbres ou une cascade, puis tout recommencer. Un jeu qui occupe les mains et l'imagination, loin des écrans.</p>
-      <ul class="faits">
-        <li>150 pièces</li>
-        <li>Dès 3 ans</li>
-      </ul>
-      <div class="une__achat">
-        <p class="prix prix--grand">59,00&nbsp;€</p>
-        <a class="bouton bouton--corail" href="#">Ajouter au panier <i aria-hidden="true">→</i></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Univers bébé -->
-  <section class="section encart bande bande--bebe">
-    <div class="bande__tete">
-      <div>
-        <span class="sur-titre">Univers bébé</span>
-        <h2>Le quotidien des tout-petits</h2>
-      </div>
+  <!-- Bébé -->
+  <section class="encart rayon">
+    <div class="rayon__tete">
+      <h2>Bébé</h2>
       <a class="voir-tout" href="#">Voir tout</a>
     </div>
-    <div class="bebe">
-      <article class="carte carte--large">
+    <div class="grille">
+      <article class="carte">
         <a class="carte__image" href="#"><img src="img/produits/siege-bain.jpg" alt="Siège de bain réglable"></a>
-        <div class="carte__corps">
-          <span class="carte__cat">Bain</span>
-          <h3><a href="#">Siège de bain réglable</a></h3>
-          <div class="carte__pied">
-            <p class="prix">39,00&nbsp;€</p>
-            <a class="ajout" href="#" aria-label="Ajouter au panier">+</a>
-          </div>
-        </div>
+        <h3><a href="#">Siège de bain réglable</a></h3>
+        <p class="prix prix--attente">Prix à définir</p>
       </article>
-      <div class="bebe__colonne">
-        <article class="carte carte--ligne">
-          <a class="carte__image" href="#"><img src="img/produits/culottes.jpg" alt="Culottes d'apprentissage à motifs"></a>
-          <div class="carte__corps">
-            <span class="carte__cat">Propreté</span>
-            <h3><a href="#">Culottes d'apprentissage — lot de 6</a></h3>
-            <div class="carte__pied">
-              <p class="prix">24,00&nbsp;€</p>
-              <a class="bouton bouton--petit" href="#">Choisir une taille</a>
-            </div>
-          </div>
-        </article>
-        <article class="carte carte--ligne carte--rupture">
-          <a class="carte__image" href="#"><img src="img/produits/biberon.jpg" alt="Biberon en silicone bleu"><span class="badge badge--gris">Rupture</span></a>
-          <div class="carte__corps">
-            <span class="carte__cat">Repas</span>
-            <h3><a href="#">Biberon en silicone</a></h3>
-            <div class="carte__pied">
-              <p class="prix">19,00&nbsp;€</p>
-              <a class="bouton bouton--petit bouton--contour" href="#">Voir le produit</a>
-            </div>
-          </div>
-        </article>
-      </div>
+      <article class="carte">
+        <a class="carte__image" href="#"><img src="img/produits/culottes.jpg" alt="Culottes d'apprentissage"></a>
+        <h3><a href="#">Culottes d'apprentissage</a></h3>
+        <p class="prix prix--attente">Prix à définir</p>
+      </article>
+      <article class="carte">
+        <a class="carte__image" href="#"><img src="img/produits/biberon.jpg" alt="Biberon"></a>
+        <h3><a href="#">Biberon</a></h3>
+        <p class="prix prix--attente">Prix à définir</p>
+      </article>
     </div>
-  </section>
-
-  <!-- Récit -->
-  <section class="section encart recit">
-    <figure class="recit__photo cadre">
-      <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=1000&h=900&fit=crop&crop=faces&q=80" alt="Petite fille souriante, le visage couvert de peinture">
-    </figure>
-    <div class="recit__texte">
-      <span class="sur-titre">À propos</span>
-      <h2>Des jouets pour lever les yeux de l'écran.</h2>
-      <p>zoomieskids propose des jouets de construction et des jeux de logique pour que les enfants construisent, cherchent et inventent avec leurs mains, et des accessoires pour accompagner le quotidien de bébé.</p>
-      <a class="voir-tout" href="#">En savoir plus</a>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section encart faq">
-    <h2>Questions fréquentes</h2>
-    <div class="faq__liste">
-      <details open>
-        <summary>Combien coûte la livraison&nbsp;?</summary>
-        <p>La livraison en France coûte 4,90&nbsp;€. Elle est offerte dès 60&nbsp;€ d'achat.</p>
-      </details>
-      <details>
-        <summary>Puis-je retourner un article&nbsp;?</summary>
-        <p>Oui. Vous disposez de 14 jours après réception pour exercer votre droit de rétractation.</p>
-      </details>
-      <details>
-        <summary>À partir de quel âge&nbsp;?</summary>
-        <p>L'âge conseillé est indiqué sur chaque fiche produit.</p>
-      </details>
-      <details>
-        <summary>Le paiement est-il sécurisé&nbsp;?</summary>
-        <p>Oui, le paiement passe par une connexion sécurisée.</p>
-      </details>
-    </div>
-  </section>
-
-  <!-- Engagements -->
-  <section class="engagements encart">
-    <div><span class="rond rond--corail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/></svg></span><p><strong>Livraison offerte</strong>dès 60&nbsp;€ en France</p></div>
-    <div><span class="rond rond--corail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4"/></svg></span><p><strong>14 jours</strong>pour changer d'avis</p></div>
-    <div><span class="rond rond--corail"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><p><strong>Paiement sécurisé</strong>connexion chiffrée</p></div>
   </section>
 
 </main>
 
 <footer class="pied encart">
-  <div class="pied__colonnes">
-    <div>
-      <a class="logo logo--pied" href="#">zoomies<span>kids</span></a>
-      <p>Jouets de construction et accessoires bébé.</p>
-      <p>zoomiezkids@gmail.com</p>
-    </div>
-    <nav aria-label="Boutique"><h3>Boutique</h3><a href="#">La boutique</a><a href="#">Bébé</a><a href="#">Enfants</a></nav>
-    <nav aria-label="Informations"><h3>Informations</h3><a href="#">À propos</a><a href="#">Contact</a><a href="#">Livraison et retours</a></nav>
-    <nav aria-label="Légal"><h3>Légal</h3><a href="#">CGV</a><a href="#">Mentions légales</a><a href="#">Confidentialité</a></nav>
-  </div>
-  <p class="pied__bas">© 2026 zoomieskids</p>
+  <a class="logo logo--pied" href="#">zoomies<span>kids</span></a>
+  <nav aria-label="Pied de page"><a href="#">À propos</a><a href="#">Contact</a><a href="#">CGV</a><a href="#">Mentions légales</a></nav>
+  <p>zoomiezkids@gmail.com</p>
 </footer>
 
 <script>
