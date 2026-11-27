@@ -63,6 +63,9 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 .bouton { display: inline-flex; align-items: center; justify-content: center; padding: 15px 28px; border-radius: 12px; background: var(--accent); color: var(--sur-accent); font-weight: 600; transition: opacity .2s; }
 .bouton:hover { opacity: .85; }
 
+.banniere__sous-titre { color: var(--sourdine); font-size: 17px; max-width: 42ch; }
+@media (max-width: 760px) { .banniere__sous-titre { font-size: 13px; } }
+
 /* Filtres */
 .filtres { display: flex; gap: 8px; margin-top: 40px; flex-wrap: wrap; }
 .filtres a { padding: 11px 24px; border-radius: 999px; background: var(--surface); font-weight: 600; font-size: 14px; }
