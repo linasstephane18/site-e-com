@@ -59,7 +59,7 @@ if ( ! function_exists( 'c2woo_deployer' ) ) :
 		if ( ! empty( $r['sauvegarde']['boutique_existante'] ) && empty( $p['forcer_catalogue'] ) ) {
 			$r['avertissements'][] = 'Des produits existent déjà : catalogue de démonstration NON importé (forcer_catalogue pour passer outre).';
 		} else {
-			$r['catalogue'] = c2woo_catalogue( $p );
+			$r['catalogue'] = c2woo_catalogue( $p, $r['medias'] );
 		}
 
 		$r['formulaires'] = c2woo_formulaires( $p );
@@ -535,7 +535,7 @@ if ( ! function_exists( 'c2woo_deployer' ) ) :
 	}
 
 	// ------------------------------------------------------------------ 6
-	function c2woo_catalogue( $p ) {
+	function c2woo_catalogue( $p, $medias = array() ) {
 		$out = array( 'categories' => array(), 'produits' => array() );
 
 		// Catégories — les parents d'abord.
@@ -579,7 +579,8 @@ if ( ! function_exists( 'c2woo_deployer' ) ) :
 			}
 		}
 
-		// Produits — clé : SKU. Aucune image : le placeholder WooCommerce s'affiche.
+		// Produits — clé : SKU. Sans « image », le placeholder WooCommerce s'affiche ;
+		// « image » : slug d'un média (photo fournie par le client) → image du produit.
 		$ids = array();
 		foreach ( array_values( (array) ( $p['produits'] ?? array() ) ) as $rang => $d ) {
 			$id   = wc_get_product_id_by_sku( $d['sku'] );
@@ -597,6 +598,11 @@ if ( ! function_exists( 'c2woo_deployer' ) ) :
 			$prod->set_description( $d['description'] ?? '' );
 			$prod->set_featured( ! empty( $d['vedette'] ) );
 			$prod->set_menu_order( (int) ( $d['ordre'] ?? 0 ) );
+			if ( ! empty( $d['image'] ) && ! empty( $medias[ $d['image'] ]['id'] ) ) {
+				$prod->set_image_id( (int) $medias[ $d['image'] ]['id'] );
+			} else {
+				$prod->set_image_id( 0 );
+			}
 			// Dates échelonnées dans l'ordre du fichier (le dernier produit est le plus
 			// récent) : créés dans la même seconde, les produits sortiraient dans un
 			// ordre arbitraire des collections « nouveautés » et du tri par date.

@@ -1,0 +1,154 @@
+{
+  "marque": "zoomieskids",
+  "theme": "zoomieskids",
+  "mise_en_ligne": false,
+  "extensions": [
+    "contact-form-7"
+  ],
+  "reglages": {
+    "slogan": "Jouets de construction anti écran et accessoires pour bébé",
+    "pays": "FR",
+    "ville": "",
+    "adresse": "",
+    "code_postal": "",
+    "devise": "EUR",
+    "tva": 20,
+    "livraison": {
+      "zone": "France",
+      "forfait": 4.9,
+      "gratuite_des": 60,
+      "titre_forfait": "Livraison",
+      "titre_gratuite": "Livraison offerte"
+    },
+    "paiements_test": [
+      "bacs"
+    ],
+    "ratio_vignettes": "1:1",
+    "placeholder_produit": "placeholder-1x1",
+    "inscription_mon_compte": true,
+    "permaliens": {
+      "produit": "produit",
+      "categorie": "categorie-produit",
+      "etiquette": "etiquette-produit"
+    },
+    "catalogue": {
+      "colonnes": 4,
+      "rangees": 3
+    }
+  },
+  "medias": {
+    "placeholder-1x1": "",
+    "heros": "Bébé entouré de jouets sur un tapis blanc",
+    "univers-bebe": "Bébé en combinaison ourson",
+    "a-propos": "Petite fille souriante, le visage couvert de peinture",
+    "blocs-magnetiques": "Cubes magnétiques de construction assemblés en maison et cascade",
+    "mini-briques": "Mini briques de construction",
+    "kit-mortier": "Kit mortier avec truelle, bac et équerre",
+    "siege-bain": "Siège de bain réglable",
+    "culottes": "Culottes d'apprentissage à motifs",
+    "biberon": "Biberon",
+    "logo": "zoomieskids",
+    "favicon": "Z"
+  },
+  "logo": "logo",
+  "favicon": "favicon",
+  "categories": [
+    {
+      "slug": "bebe",
+      "nom": "Bébé",
+      "description": "Des accessoires pensés pour le quotidien de bébé."
+    },
+    {
+      "slug": "enfants",
+      "nom": "Enfants",
+      "description": "Des jeux de construction qui occupent les mains et éveillent la créativité."
+    }
+  ],
+  "attributs": [],
+  "produits": [
+    {
+      "sku": "ZK-E01",
+      "nom": "Cubes magnétiques de construction — 150 pièces",
+      "type": "simple",
+      "prix": "59",
+      "categories": ["enfants"],
+      "image": "blocs-magnetiques",
+      "vedette": true,
+      "extrait": "150 cubes qui s'assemblent par aimants. Dès 3 ans.",
+      "description": "Des cubes qui s'assemblent par aimants pour bâtir une maison, des arbres ou une cascade, puis tout recommencer."
+    },
+    {
+      "sku": "ZK-E02",
+      "nom": "Mini briques de construction",
+      "type": "simple",
+      "prix": "39",
+      "categories": ["enfants"],
+      "image": "mini-briques",
+      "extrait": "",
+      "description": ""
+    },
+    {
+      "sku": "ZK-E03",
+      "nom": "Kit mortier et outils",
+      "type": "simple",
+      "prix": "39",
+      "categories": ["enfants"],
+      "image": "kit-mortier",
+      "extrait": "Mortier, truelle, bac et équerre.",
+      "description": ""
+    },
+    {
+      "sku": "ZK-B01",
+      "nom": "Siège de bain réglable",
+      "type": "simple",
+      "prix": "39",
+      "categories": ["bebe"],
+      "image": "siege-bain",
+      "extrait": "",
+      "description": ""
+    },
+    {
+      "sku": "ZK-B02",
+      "nom": "Culottes d'apprentissage",
+      "type": "simple",
+      "prix": "39",
+      "categories": ["bebe"],
+      "image": "culottes",
+      "extrait": "",
+      "description": ""
+    },
+    {
+      "sku": "ZK-B03",
+      "nom": "Biberon",
+      "type": "simple",
+      "prix": "39",
+      "categories": ["bebe"],
+      "image": "biberon",
+      "extrait": "",
+      "description": ""
+    }
+  ],
+  "formulaires": [
+    {
+      "titre": "zoomieskids — Contact",
+      "gabarit": "@contenus/formulaire-contact.txt",
+      "destinataire": "zoomiezkids@gmail.com"
+    }
+  ],
+  "pages": [
+    { "slug": "accueil", "titre": "Accueil", "contenu": "@contenus/accueil.html" },
+    { "slug": "a-propos", "titre": "À propos", "contenu": "@contenus/a-propos.html" },
+    { "slug": "contact", "titre": "Contact", "contenu": "@contenus/contact.html" },
+    { "slug": "mentions-legales", "titre": "Mentions légales", "contenu": "@contenus/mentions-legales.html" },
+    { "slug": "livraison-et-retours", "titre": "Livraison et retours", "contenu": "@contenus/livraison-retours.html" }
+  ],
+  "pages_woocommerce": {
+    "boutique": { "titre": "La boutique", "slug": "boutique" },
+    "panier": { "titre": "Panier", "slug": "panier", "contenu": "@contenus/panier.html" },
+    "commande": { "titre": "Commande", "slug": "commande", "contenu": "@contenus/commande.html" },
+    "mon-compte": { "titre": "Mon compte", "slug": "mon-compte", "contenu": "@contenus/mon-compte.html" },
+    "cgv": { "titre": "Conditions générales de vente", "slug": "conditions-generales-de-vente", "contenu": "@contenus/cgv.html" },
+    "confidentialite": { "titre": "Politique de confidentialité", "slug": "politique-de-confidentialite", "contenu": "@contenus/confidentialite.html" }
+  },
+  "accueil": "accueil"
+}
