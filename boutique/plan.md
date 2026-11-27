@@ -1,7 +1,8 @@
 # Plan — zoomieskids
 
-Brief incomplet : seule la référence a été fournie. Nom, contact et catalogue sont provisoires,
-déduits de la référence (mode femme / homme), à remplacer par ceux du client.
+Nom confirmé : zoomieskids (contact : zoomiezkids@gmail.com, adresse réelle du client).
+Vend : jouets de construction « anti écran » (cubes magnétiques, cubes aimantés, jeux de logique) et accessoires bébé.
+Prix connus : 39 € et 59 €. Les autres prix, la promo et la livraison sont provisoires.
 
 ## 1 · Relevé de la référence
 Écarté comme présentation : collage de trois écrans de téléphone sur fond gris, coins d'appareil, encoche.
