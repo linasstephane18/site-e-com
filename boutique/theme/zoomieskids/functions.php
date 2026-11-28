@@ -146,3 +146,13 @@ add_filter(
 	10,
 	2
 );
+
+/**
+ * Prix TTC identiques pour tous les visiteurs.
+ *
+ * Les prix sont saisis TTC (TVA française). Sans ce filtre, WooCommerce retire
+ * la TVA quand il ne connaît pas l'adresse du client (compte sans adresse,
+ * visiteur géolocalisé hors de France) : 39 € s'affichait 32,50 €.
+ * La boutique ne livre qu'en France : le prix affiché est toujours le prix payé.
+ */
+add_filter( 'woocommerce_adjust_non_base_location_prices', '__return_false' );

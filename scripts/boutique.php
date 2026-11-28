@@ -340,6 +340,9 @@ if ( ! function_exists( 'c2woo_deployer' ) ) :
 			'woocommerce_calc_taxes'                    => 'yes',
 			'woocommerce_prices_include_tax'            => 'yes',
 			'woocommerce_tax_display_shop'              => 'incl',
+			// Adresse client par défaut = celle de la boutique : sans cela, un visiteur
+			// géolocalisé hors de France voit les prix sans TVA (39 € → 32,50 €).
+			'woocommerce_default_customer_address'      => 'base',
 			'woocommerce_tax_display_cart'              => 'incl',
 			'woocommerce_tax_total_display'             => 'single',
 			'woocommerce_tax_round_at_subtotal'         => 'no',
