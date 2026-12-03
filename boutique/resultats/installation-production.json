@@ -1,0 +1,130 @@
+{
+ "success": true,
+ "data": {
+  "success": true,
+  "return_value": {
+   "cible": "production",
+   "avertissements": [
+    "Mode « Bientôt disponible » actif : invisible déconnecté. Le lever = mise en ligne, à demander au client."
+   ],
+   "sauvegarde": {
+    "produits": 0,
+    "commandes": 0,
+    "boutique_existante": false,
+    "fichier": "wp-content/c2woo-sauvegardes/sauvegarde-avant-boutique-20261128-104506.json"
+   },
+   "medias": {
+    "placeholder-1x1": {
+     "id": 14,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/placeholder-1x1-1.png"
+    },
+    "heros": {
+     "id": 15,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/heros.jpg"
+    },
+    "univers-bebe": {
+     "id": 16,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/univers-bebe.jpg"
+    },
+    "a-propos": {
+     "id": 17,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/a-propos.jpg"
+    },
+    "blocs-magnetiques": {
+     "id": 18,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/blocs-magnetiques.jpg"
+    },
+    "mini-briques": {
+     "id": 19,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/mini-briques.jpg"
+    },
+    "kit-mortier": {
+     "id": 20,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/kit-mortier.jpg"
+    },
+    "siege-bain": {
+     "id": 21,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/siege-bain.jpg"
+    },
+    "culottes": {
+     "id": 22,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/culottes.jpg"
+    },
+    "biberon": {
+     "id": 23,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/biberon.jpg"
+    },
+    "logo": {
+     "id": 24,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/logo.png"
+    },
+    "favicon": {
+     "id": 25,
+     "url": "https://zoomieskids.shop/wp-content/uploads/2026/11/favicon.png"
+    }
+   },
+   "reglages": {
+    "permaliens": {
+     "product_base": "produit",
+     "category_base": "categorie-produit",
+     "tag_base": "etiquette-produit",
+     "attribute_base": "",
+     "use_verbose_page_rules": false
+    },
+    "points_de_terminaison": {
+     "checkout_pay": "paiement",
+     "checkout_order_received": "commande-recue",
+     "myaccount_orders": "commandes",
+     "myaccount_view_order": "voir-commande",
+     "myaccount_downloads": "telechargements",
+     "myaccount_edit_account": "modifier-compte",
+     "myaccount_edit_address": "adresses",
+     "myaccount_payment_methods": "moyens-de-paiement",
+     "myaccount_lost_password": "mot-de-passe-perdu",
+     "logout": "deconnexion"
+    },
+    "placeholder_produit": 14,
+    "tva": 1,
+    "zone_livraison": 1,
+    "bientot_disponible": "yes (tout le site)"
+   },
+   "catalogue": {
+    "categories": {
+     "bebe": 16,
+     "enfants": 17
+    },
+    "produits": {
+     "ZK-E01": 27,
+     "ZK-E02": 28,
+     "ZK-E03": 29,
+     "ZK-B01": 30,
+     "ZK-B02": 31,
+     "ZK-B03": 32
+    }
+   },
+   "formulaires": {
+    "zoomieskids — Contact": 33
+   },
+   "pages": {
+    "accueil": 34,
+    "a-propos": 17,
+    "contact": 36,
+    "mentions-legales": 37,
+    "livraison-et-retours": 38,
+    "woocommerce:boutique": 8,
+    "woocommerce:panier": 9,
+    "woocommerce:commande": 10,
+    "woocommerce:mon-compte": 11,
+    "woocommerce:cgv": 43,
+    "woocommerce:confidentialite": 3
+   },
+   "accueil": {
+    "page_on_front": 34
+   },
+   "purge": "compositions, thème, theme.json et cache objet purgés"
+  },
+  "output": "",
+  "errors": [],
+  "execution_time_ms": 5808.82
+ }
+}

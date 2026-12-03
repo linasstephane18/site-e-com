@@ -1,0 +1,25 @@
+const { chromium } = require('playwright');
+(async () => {
+  const [url, out] = process.argv.slice(2);
+  const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+  await p.goto(url, { waitUntil: 'networkidle', timeout: 90000 });
+  await p.goto('https://zoomieskids.shop/boutique/?frais=5', { waitUntil: 'networkidle' });
+  const prix = await p.$$eval('.carte-prix', e => e.map(x => x.innerText.trim()));
+  console.log('prix boutique', JSON.stringify(prix));
+  await p.goto('https://zoomieskids.shop/produit/cubes-magnetiques-de-construction-150-pieces/', { waitUntil: 'networkidle' });
+  await p.click('button.single_add_to_cart_button, button:has-text("Ajouter au panier")'); await p.waitForTimeout(3000);
+  await p.goto('https://zoomieskids.shop/commande/', { waitUntil: 'networkidle' }); await p.waitForTimeout(3000);
+  const f = async (sel, v) => { const el = await p.$(sel); if (el) { await el.fill(''); await el.fill(v); } };
+  await f('#email', 'test@exemple.fr'); await f('#shipping-first_name', 'Test'); await f('#shipping-last_name', 'Recette');
+  await f('#shipping-address_1', '1 rue de la Recette'); await f('#shipping-postcode', '75001'); await f('#shipping-city', 'Paris');
+  await p.waitForTimeout(2500);
+  const total = await p.$eval('.wc-block-components-totals-footer-item .wc-block-components-totals-item__value', e => e.innerText).catch(()=>'?');
+  console.log('total commande', total);
+  const cgv = await p.$('.wc-block-checkout__terms input[type=checkbox]'); if (cgv) await cgv.check();
+  await p.click('.wc-block-components-checkout-place-order-button'); 
+  await p.waitForURL(/order-received|commande-recue|commande\/.+/, { timeout: 60000 }).catch(()=>{});
+  await p.waitForTimeout(3000);
+  console.log('url', p.url().replace(/key=[^&]+/,'key=…'));
+  await p.screenshot({ path: out + '/confirmation.png', fullPage: true });
+  await b.close();
+})();
