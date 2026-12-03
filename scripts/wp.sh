@@ -2,6 +2,7 @@
 # Appelle une "ability" Novamira en HTTP direct, sans installer le serveur MCP.
 #
 # Usage :  ACCES=<dossier-d-acces> scripts/wp.sh <ability> '<json des parametres>'
+# Appel qui modifie le site (Novamira 2) : RESUME='phrase claire' ATTENTION=0..10 [DETAILS=…] [DEMANDE=code]
 # Exemple : ACCES=~/.config/claude-to-woocommerce/ma-boutique scripts/wp.sh novamira/execute-php '{"code":"return 1;"}'
 #
 # <dossier-d-acces> est créé par scripts/connecteur.py à partir du bundle .mcpb
@@ -42,10 +43,17 @@ ouvrir_session() {
 
 appeler() {
   BODY=$(python3 -c "
-import json,sys
+import json,sys,os,secrets
+args={'ability_name':sys.argv[1],'parameters':json.loads(sys.argv[2])}
+# Novamira 2 : fiche de relecture pour tout appel qui peut modifier le site
+if os.environ.get('RESUME'):
+    r={'attention':int(os.environ.get('ATTENTION','3')),'summary':os.environ['RESUME'][:240],
+       'call_id':os.environ.get('CALL_ID') or secrets.token_hex(8)}
+    if os.environ.get('DETAILS'): r['details']=os.environ['DETAILS'][:1500]
+    args['review']=r
+if os.environ.get('DEMANDE'): args['request_id']=os.environ['DEMANDE']
 print(json.dumps({'jsonrpc':'2.0','id':2,'method':'tools/call','params':{
-  'name':'mcp-adapter-execute-ability',
-  'arguments':{'ability_name':sys.argv[1],'parameters':json.loads(sys.argv[2])}}}))
+  'name':'mcp-adapter-execute-ability','arguments':args}}))
 " "$1" "$2")
   curl -s --max-time 180 -u "$U:$P" -X POST "$A" \
     -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \
@@ -55,7 +63,7 @@ print(json.dumps({'jsonrpc':'2.0','id':2,'method':'tools/call','params':{
 OUT=$(appeler "$1" "${2:-{\}}")
 
 # une session expirée se rouvre toute seule
-if printf '%s' "$OUT" | grep -q 'Missing Mcp-Session-Id\|Invalid session'; then
+if printf '%s' "$OUT" | grep -q 'Missing Mcp-Session-Id\|Invalid session\|Session not found\|expired session'; then
   SID=$(ouvrir_session) || exit 1
   OUT=$(appeler "$1" "${2:-{\}}")
 fi
