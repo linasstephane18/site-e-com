@@ -8,6 +8,8 @@
   "reglages": {
     "slogan": "Jouets de construction anti écran et accessoires pour bébé",
     "pays": "FR",
+    "pays_de_vente": "tous",
+    "taxe_selon": "base",
     "ville": "",
     "adresse": "",
     "code_postal": "",
@@ -16,9 +18,7 @@
     "livraison": {
       "zone": "France",
       "forfait": 4.9,
-      "gratuite_des": 60,
-      "titre_forfait": "Livraison",
-      "titre_gratuite": "Livraison offerte"
+      "titre_forfait": "Livraison"
     },
     "paiements_test": [
       "bacs"

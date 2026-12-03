@@ -328,8 +328,9 @@ if ( ! function_exists( 'c2woo_deployer' ) ) :
 			'woocommerce_store_address'                 => $g['adresse'] ?? '',
 			'woocommerce_store_city'                    => $g['ville'] ?? '',
 			'woocommerce_store_postcode'                => $g['code_postal'] ?? '',
-			'woocommerce_allowed_countries'             => 'specific',
-			'woocommerce_specific_allowed_countries'    => (array) ( $g['pays_de_vente'] ?? array( $g['pays'] ?? 'FR' ) ),
+			// « pays_de_vente »: "tous" laisse la vente ouverte à tous les pays.
+			'woocommerce_allowed_countries'             => ( 'tous' === ( $g['pays_de_vente'] ?? '' ) ) ? 'all' : 'specific',
+			'woocommerce_specific_allowed_countries'    => ( 'tous' === ( $g['pays_de_vente'] ?? '' ) ) ? array() : (array) ( $g['pays_de_vente'] ?? array( $g['pays'] ?? 'FR' ) ),
 			'woocommerce_ship_to_countries'             => '',
 			'woocommerce_currency'                      => $g['devise'] ?? 'EUR',
 			'woocommerce_currency_pos'                  => 'right_space',
@@ -338,6 +339,8 @@ if ( ! function_exists( 'c2woo_deployer' ) ) :
 			'woocommerce_price_num_decimals'            => 2,
 			// TVA : prix saisis et affichés TTC
 			'woocommerce_calc_taxes'                    => 'yes',
+			// « taxe_selon »: "base" applique la TVA du pays de la boutique à toutes les commandes.
+			'woocommerce_tax_based_on'                  => $g['taxe_selon'] ?? 'shipping',
 			'woocommerce_prices_include_tax'            => 'yes',
 			'woocommerce_tax_display_shop'              => 'incl',
 			// Adresse client par défaut = celle de la boutique : sans cela, un visiteur
